@@ -4,17 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="storageFunctions.js"></script>
+    <script src="app.js" defer></script>
 </head>
 <body>
-    <h1>Mon Store</h1>
-    <div class="filters">
-        <button id="women">Women's clothes</button>
-        <button id="men">Men's clothes</button>
-        <button id="electronics">Electronics</button>
-        <button id="jewellery">Jewellery</button>
-    </div>
-    <section id="products">
-        
-    </section>
+    <header>
+        <a href="index.html">LOGO</a>
+        <p id="panier">Panier: <span></span></p>
+    </header>
+    <main class="container-1000">
+        <h1>Mon Store</h1>
+        <div class="filters">
+            <button class="filter filter-selected" id="all">All</button>
+            <button class="filter" id="women">Women's clothing</button>
+            <button class="filter" id="men">Men's clothing</button>
+            <button class="filter" id="electronics">Electronics</button>
+            <button class="filter" id="jewelery">Jewelery</button>
+        </div>
+        <section class="flex gap-32 mt-64" id="products">
+            
+        </section>
+    </main>
 </body>
 </html>
