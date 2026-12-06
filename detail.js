@@ -1,6 +1,9 @@
 
 let produitSection = document.querySelector("#produit")
-let id = location.href.split("id=")[1]
+
+const params = new URLSearchParams(window.location.search);
+const id = params.get("id")
+
 const cta = document.querySelector("#ajouter")
 
 // si j'ai des elements dans mon panier je les affiche 
