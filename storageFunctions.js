@@ -1,5 +1,5 @@
 /**
- * Rôle : Ajoute un élément au panier stocké dans le localStorage
+ * Rôle : Ajoute un élément dans le localStorage a la clé items
  * Paramètres : item (Object) - L'objet représentant l'élément à ajouter
  * Retour : Aucun 
  */
@@ -10,7 +10,7 @@ function addItem(item){
 }
 
 /**
- * Rôle : Récupère la liste des éléments stockés dans le localStorage
+ * Rôle : Récupère la liste des éléments stockés dans le localStorage a la clé items
  * Paramètres : Aucun
  * Retour :  Un tableau contenant les éléments stockés, ou un tableau vide
  */
@@ -30,9 +30,9 @@ function removeItem(id) {
 }
 
 /**
- * Rôle : Recherche les éléments du panier correspondant à un identifiant
+ * Rôle : Recherche un item connaissant son identifiant 
  * Paramètres : id (Number) - L'identifiant de l'élément recherché
- * Retour : A Un tableau contenant les éléments correspondants (vide si aucun résultat)
+ * Retour :  l' élément correspondant (vide si aucun résultat)
  */
 function findItem(id){
     const items = getItems()
@@ -40,9 +40,9 @@ function findItem(id){
 }
 
 /**
- * Rôle : Retourne le nombre d'éléments présents dans le panier
+ * Rôle : Retourne le nombre d'éléments présents dans le localStorage a la clé items
  * Paramètres : Aucun
- * Retour : Number - Le nombre total d'éléments dans le panier
+ * Retour : Number - Le nombre total d'éléments dans le localStorage
  */
 function numberOfItems(){
     return getItems().length
